@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0b3f,50:8a2b3f,100:ff6a00&height=230&section=header&text=Mohamed%20Ahmed&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Flutter%20Developer%20%E2%86%92%20Building%20Full-Stack%20with%20Node.js&descAlignY=58&descSize=18&descColor=f4d9c6" alt="header banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0b3f,50:8a2b3f,100:ff6a00&height=230&section=header&text=Mohamed%20Ahmed&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Node.js%20Backend%20Developer&descAlignY=58&descSize=18&descColor=f4d9c6" alt="header banner"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=600&color=FF6A00&center=true&vCenter=true&width=850&lines=Junior+Software+Engineer+%F0%9F%93%B1;1%2B+Year+Building+Apps+with+Flutter+%26+Dart;Now+Going+Deep+into+Node.js+%2B+MongoDB+%E2%9A%99%EF%B8%8F;I+Learn+by+Shipping+Real+Projects+%F0%9F%9A%80;Based+in+Egypt+%F0%9F%87%AA%F0%9F%87%AC" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=600&color=FF6A00&center=true&vCenter=true&width=850&lines=Backend+Developer+%E2%9A%99%EF%B8%8F;Node.js+%C2%B7+Express+%C2%B7+MongoDB+%C2%B7+Redis;Shipped+Flutter+Apps+Before+Going+Backend+%F0%9F%93%B1;I+Learn+by+Building+Real+Projects+%F0%9F%9A%80;Based+in+Egypt+%F0%9F%87%AA%F0%9F%87%AC" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -17,9 +17,9 @@
 
 ## 👋 About Me
 
-I'm a **Junior Software Engineer** with 1+ year of hands-on experience building mobile apps with **Flutter & Dart** — Clean Architecture, MVVM, state management (Bloc/Cubit, Provider), and REST API integration.
+I'm a **backend developer** working with **Node.js, Express, MongoDB and Redis**. Before going backend I spent 1+ year shipping mobile apps with **Flutter & Dart** (Clean Architecture, MVVM, Bloc/Cubit), which taught me how real products fit together end to end.
 
-My focus today is **backend engineering**. I started with Flutter only, and I'm now learning **JavaScript (ES6+ modules) → Node.js → Express → MongoDB/Mongoose** step by step, so I can build complete full-stack products instead of relying only on Firebase.
+My main project is **Saraha (صراحة)**, an anonymous-messaging app with a backend I designed and built myself: JWT auth with refresh-token rotation, email OTP verification, rate limiting, AES-256-GCM encryption, and 65 automated tests.
 
 I don't just watch tutorials — I learn by **building real things**, and I comment my code heavily to make sure I understand every layer of the architecture.
 
@@ -28,26 +28,26 @@ I don't just watch tutorials — I learn by **building real things**, and I comm
 <td width="50%" valign="top">
 
 ### 🔭 Working on
-- **Saraha (صراحة)** — an app with my own Node.js + MongoDB backend *(planning & database design)*
-- Hands-on Node.js projects to practice Express, Socket.io and MongoDB
+- **Saraha (صراحة)** — anonymous-messaging app; Node.js + MongoDB + Redis backend **built**, React frontend in progress
+- Deepening backend fundamentals: security, testing, deployment
 
 ### 🌱 Learning
-- Node.js core modules (`events`, `fs`, ...)
-- Express.js & REST API design
-- MongoDB + Mongoose (schemas, models, relations)
-- ORMs with Sequelize (SQL)
+- Backend security in depth (auth, rate limiting, validation)
+- Testing Node.js apps (node:test, mocks)
+- Deployment (Render / Vercel) & CI
+- React on the frontend
 
 </td>
 <td width="50%" valign="top">
 
 ### 💡 Fun facts
-- 🚀 Aiming to build and ship my own full-stack apps (Flutter + Node.js)
+- 🚀 Aiming to build and ship my own full-stack apps (Node.js + React)
 - 🌍 Interested in offline-first apps for Arabic-speaking markets
 - 🗣️ Comfortable in **Arabic & English**
 - 🧠 Believe in understanding *why* the code works, not just copy-pasting it
 
 ### 💬 Ask me about
-Flutter · Clean Architecture · Firebase · Node.js/Express basics
+Node.js · Express · MongoDB · JWT auth · REST API design
 
 </td>
 </tr>
@@ -63,8 +63,8 @@ graph LR
     B --> C[Wanted a Real Backend<br/>Not Just Firebase]
     C --> D[JavaScript ES6 → Node.js]
     D --> E[Express REST APIs<br/>+ Socket.io Real-time Chat]
-    E --> F[MongoDB + Mongoose<br/>& Sequelize ORM]
-    F --> G[Full-Stack Apps<br/>Flutter + Node.js]
+    E --> F[Saraha Backend<br/>JWT · OTP · Redis · Rate Limiting]
+    F --> G[Full-Stack Apps<br/>Node.js + React]
     style A fill:#2b0b3f,stroke:#ff6a00,color:#fff
     style G fill:#ff6a00,stroke:#2b0b3f,color:#fff
 ```
@@ -73,7 +73,22 @@ graph LR
 
 ## 🧰 Tech Stack
 
-**📱 Mobile**
+**⚙️ Backend (main focus)**
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io"/>
+  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white" alt="Sequelize"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+</p>
+
+**📱 Mobile (previous focus)**
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
@@ -84,19 +99,6 @@ graph LR
   <img src="https://img.shields.io/badge/Dio-0091EA?style=for-the-badge" alt="Dio"/>
   <img src="https://img.shields.io/badge/Hive-FFA000?style=for-the-badge" alt="Hive"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-</p>
-
-**⚙️ Backend (actively growing)**
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose"/>
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io"/>
-  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white" alt="Sequelize"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </p>
 
 **🛠️ Tools & Practices**
@@ -117,14 +119,14 @@ graph LR
 
 | Project | Status | Stack | What it is |
 |---|---|---|---|
-| 💬 **Saraha (صراحة)** | 📝 Planning & DB design | Node.js · MongoDB | An honesty app with a backend I'm designing and building myself |
+| 💬 **[Saraha (صراحة)](https://github.com/Mohamed20186/saraha)** | ✅ Backend built · 🎨 Frontend in progress | Node.js · Express · MongoDB · Redis | Anonymous messaging app: OTP-verified accounts, JWT rotation, rate limiting, attachments, Arabic/English |
 | 📡 **Real-time Chat** | ✅ Built | Node.js · Socket.io | Real-time chat app, heavily commented to understand the architecture end-to-end |
 | 🔧 **CRUD REST API** | ✅ Built | Node.js · Express | Full GET / POST / PUT / DELETE API |
 | 🧪 **ColdTrack** | 📚 Practice project | JavaScript | Cold-chain inventory system built to lock in JavaScript fundamentals |
 
 ---
 
-## 📱 Flutter Projects
+## 📱 Mobile Apps I Shipped (Flutter)
 
 | App | Highlights |
 |---|---|
@@ -146,10 +148,10 @@ graph LR
 - [x] JavaScript fundamentals (ES6+ modules)
 - [x] Node.js + Express CRUD REST API
 - [x] Real-time apps with Socket.io
-- [ ] MongoDB + Mongoose in depth
-- [ ] Authentication & Authorization (JWT)
-- [ ] Validation, error handling & project structure
-- [ ] Deploy a full-stack app (Flutter + Node.js + MongoDB)
+- [x] MongoDB + Mongoose in depth
+- [x] Authentication & Authorization (JWT)
+- [x] Validation, error handling & project structure
+- [ ] Deploy a full-stack app (Node.js + React + MongoDB)
 
 ---
 
@@ -168,7 +170,7 @@ graph LR
 
 ## 🤝 Open To
 
-I'm looking for opportunities as a **Junior Flutter Developer** or **Junior Backend (Node.js) Developer**, and I'm open to **full-stack** roles where I can use both.
+I'm looking for opportunities as a **Junior Backend (Node.js) Developer**, and I'm open to **full-stack** roles built around a Node.js backend.
 
 <p align="center">
   <b>📍 Egypt &nbsp;•&nbsp; 📫 mohamed.work78@gmail.com</b><br/><br/>
