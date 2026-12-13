@@ -9,7 +9,7 @@
 <p align="center">
   <a href="mailto:mohamed.work78@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/mohamed-ahmed-96b58324a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://drive.google.com/file/d/1Crr48GrTJ7qh7mFUpouEp_jTKsvLSbqe/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-FF6A00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
+  <a href="https://drive.google.com/file/d/1Q9wwnDYGtihu1VpswYu9NkWtf5TB9M2J/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-FF6A00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
   <a href="https://wa.me/201098719783"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 </p>
 
@@ -59,7 +59,7 @@ Node.js · Express · MongoDB · JWT auth · REST API design
 
 ```mermaid
 graph LR
-    A[Learned Flutter & Dart] --> B[Shipped Mobile Apps<br/>Weather · News · Chat · Todo · AI]
+    A[Learned Flutter & Dart] --> B[Shipped Mobile Apps<br/>Weather · News · Chat · Todo]
     B --> C[Wanted a Real Backend<br/>Not Just Firebase]
     C --> D[JavaScript ES6 → Node.js]
     D --> E[Express REST APIs<br/>+ Socket.io Real-time Chat]
@@ -135,8 +135,6 @@ graph LR
 | 📰 [News App](https://github.com/Mohamed20186/newss_app) | Provider state management · real-time articles |
 | 💬 [Chat App](https://github.com/Mohamed20186/chat_app) | MVVM · Cubit · Firebase Auth · Firestore real-time messaging |
 | ✅ [Todo App](https://github.com/Mohamed20186/todo_app) | MVVM · Firebase Auth + Firestore · multi-language support |
-| 🤖 Weather Prediction AI App | AI model + live weather API for forecasting and activity planning |
-| 🥗 Meal Recommendation App | Gemini AI · meal plans based on goals & available ingredients |
 
 ---
 
